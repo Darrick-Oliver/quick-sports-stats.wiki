@@ -1,5 +1,17 @@
 This is my way of keeping track of the updates I make to this website. Changes made before 8/16/2021 are not recorded.
 
+## 8/17/2021
+
+- Fixed issue with edit profile overlay showing on change of profile
+- Fixed edit/reply boxes in incorrect position after a reply
+- Fixed an issue that kept replies/edits open on a [deleted] comment
+- Fixed bug with profile that has no comments
+- Fixed broken 404 page
+- Added a confirmation before deleting comments
+- Added extra measures to ensure case-sensitive uniqueness of usernames/emails
+- Added case insensitive profile redirects
+- Added error handling for deleted comments
+
 ## 8/16/2021 - Commenting update
 
 - Fixed issue with deleting comments with replies (now it shows up as [deleted] instead of removing the reply)
