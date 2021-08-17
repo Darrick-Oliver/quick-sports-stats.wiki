@@ -1,4 +1,4 @@
-This changelog is my way of keeping track of the updates I make to this website. Changes made before 8/16/2021 are not recorded.
+This is my way of keeping track of the updates I make to this website. Changes made before 8/16/2021 are not recorded.
 
 ## 8/16/2021 - Commenting update
 
