@@ -13,7 +13,7 @@ This is my way of keeping track of the updates I make to this website. Changes m
 - Added error handling for deleted comments
 - Changed user context to stringified JSON, parsed in individual components (easier to expand to favorite teams, etc)
 
-## 8/16/2021 - Commenting update
+## 8/16/2021
 
 - Fixed issue with deleting comments with replies (now it shows up as [deleted] instead of removing the reply)
 - Fixed issue with account creation being blocked
