@@ -6,11 +6,12 @@ This is my way of keeping track of the updates I make to this website. Changes m
 - Fixed edit/reply boxes in incorrect position after a reply
 - Fixed an issue that kept replies/edits open on a [deleted] comment
 - Fixed bug with profile that has no comments
-- Fixed broken 404 page
+- Fixed broken 404 page, lack of 404's on illegal profiles (i.e. user/[deleted])
 - Added a confirmation before deleting comments
 - Added extra measures to ensure case-sensitive uniqueness of usernames/emails
 - Added case insensitive profile redirects
 - Added error handling for deleted comments
+- Changed user context to stringified JSON, parsed in individual components (easier to expand to favorite teams, etc)
 
 ## 8/16/2021 - Commenting update
 
