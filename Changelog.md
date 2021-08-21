@@ -1,5 +1,8 @@
 This is my way of keeping track of the updates I make to this website. Changes made before 8/16/2021 are not recorded.
 
+## 8/21/2021
+- Fixed NBA scores hanging, switched API
+
 ## 8/18/2021
 - Fixed live MLS status on cards
 - Added favorite teams to public profile
