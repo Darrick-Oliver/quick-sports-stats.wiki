@@ -1,5 +1,11 @@
 This is my way of keeping track of the updates I make to this website. Changes made before 8/16/2021 are not recorded.
 
+## 8/28/2021
+- Added live MLS standings
+- Separated MLS scores and standings
+- Fixed issue with relative links in comments
+- Fixed regex problem returning other user's comments with a shorter username ('darr' would return comments from 'darrick')
+
 ## 8/27/2021
 - Added sticky footer with GitHub/LinkedIn info
 - Added flairs to comments
