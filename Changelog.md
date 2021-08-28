@@ -1,5 +1,16 @@
 This is my way of keeping track of the updates I make to this website. Changes made before 8/16/2021 are not recorded.
 
+## 8/27/2021
+- Added sticky footer with GitHub/LinkedIn info
+- Added flairs to comments
+- Added parallax effect to home page image links
+- Fixed bug with MLS box scores showing 0 if percentage is undefined
+- Fixed issue where MLS box score wouldn't display during a game
+- Fixed an issue with postponed MLS games
+- Fixed map key errors with MLS tables
+- Fixed default edit flair settings
+- Modified MLS box score ordering (ordered by starters, then position, then minutes)
+
 ## 8/21/2021
 - Fixed NBA scores hanging, switched API
 
