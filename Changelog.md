@@ -1,5 +1,10 @@
 This is my way of keeping track of the updates I make to this website. Changes made before 8/16/2021 are not recorded.
 
+## 9/1/2021
+- Made unique route file names
+- Fixed edit profile dropdowns not rendering inline with text
+- Added new score navigation system
+
 ## 8/31/2021
 - Added substitution arrows to MLS box scores
 - Added NBA season stats (for players)
