@@ -1,5 +1,12 @@
 This is my way of keeping track of the updates I make to this website. Changes made before 8/16/2021 are not recorded.
 
+## 8/31/2021
+- Added substitution arrows to MLS box scores
+- Added NBA season stats (for players)
+- Added sortable columns in stats
+- Removed legacy edit profile page
+- Fixed an issue with standings tables overflowing
+
 ## 8/28/2021
 - Added live MLS and NBA standings
 - Added case insensitive login
