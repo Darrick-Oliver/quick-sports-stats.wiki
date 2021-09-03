@@ -1,5 +1,9 @@
 This is my way of keeping track of the updates I make to this website. Changes made before 8/16/2021 are not recorded.
 
+## 9/2/2021
+- Fixed dragging images issue
+- Fixed blocked dropdowns in edit profile
+
 ## 9/1/2021
 - Made unique route file names
 - Fixed edit profile dropdowns not rendering inline with text
