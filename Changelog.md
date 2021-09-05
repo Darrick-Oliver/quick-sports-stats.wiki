@@ -1,6 +1,6 @@
 This is my way of keeping track of the updates I make to this website. Changes made before 8/16/2021 are not recorded.
 
-## 9/5/2021
+## 9/4/2021
 - Added comment permalinks and permalink buttons
 - Added NBA data refresh every minute (MLS complicated)
 - Changed how parentIds work (root is 0)
