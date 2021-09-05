@@ -6,6 +6,7 @@ This is my way of keeping track of the updates I make to this website. Changes m
 - Changed how parentIds work (root is 0)
 - Changed some titles, added Areto prefix
 - Fixed error with 'delete' button pushed too quickly
+- Fixed login text off center
 
 ## 9/2/2021
 - Fixed dragging images issue
