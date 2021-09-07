@@ -1,5 +1,11 @@
 This is my way of keeping track of the updates I make to this website. Changes made before 8/16/2021 are not recorded.
 
+## 9/6/2021
+- Added MLS stats
+- Fixed bug where Seattle Sounders badge was labeled "Portland Trailblazers"
+- Changed close comment button box
+- Changed last edited title area
+
 ## 9/5/2021
 - Added full comment context
 - Added closable boxes for comment sections
