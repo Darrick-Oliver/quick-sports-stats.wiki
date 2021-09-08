@@ -1,5 +1,9 @@
 This is my way of keeping track of the updates I make to this website. Changes made before 8/16/2021 are not recorded.
 
+## 9/7/2021
+- Added filterable tables to player stats
+- Fixed issue with dead permalinks crashing the server
+
 ## 9/6/2021
 - Added MLS stats
 - Fixed bug where Seattle Sounders badge was labeled "Portland Trailblazers"
